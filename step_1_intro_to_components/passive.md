@@ -1,0 +1,1 @@
+A passive device does not need a power source to operate and cannot increase or inject power.

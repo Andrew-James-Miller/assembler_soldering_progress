@@ -1,0 +1,1 @@
+material of metal (for strength and formability) and ceramic (for high temperature resistance and hardness)
